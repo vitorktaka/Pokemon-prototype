@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://di1uhorgl1x75"]
+
+[ext_resource type="PackedScene" uid="uid://mw70v1hjb626" path="res://Player/player.tscn" id="1_pmfem"]
+[ext_resource type="PackedScene" uid="uid://c8j8shl12m67i" path="res://environment/wall.tscn" id="2_w32yo"]
+[ext_resource type="PackedScene" uid="uid://b1tbpno4o0skd" path="res://environment/tall_grass.tscn" id="3_712nc"]
+
+[node name="World" type="Node2D" unique_id=1063929996]
+position = Vector2(452, -4)
+
+[node name="Player" parent="." unique_id=1603207619 instance=ExtResource("1_pmfem")]
+position = Vector2(54, 150)
+
+[node name="Wall" parent="." unique_id=1350032303 instance=ExtResource("2_w32yo")]
+position = Vector2(222, -82)
+
+[node name="TallGrass" parent="." unique_id=2059192990 instance=ExtResource("3_712nc")]
+
+[node name="TallGrass6" parent="." unique_id=1414370228 instance=ExtResource("3_712nc")]
+position = Vector2(-64, -63)
+
+[node name="TallGrass3" parent="." unique_id=1865552216 instance=ExtResource("3_712nc")]
+position = Vector2(-64, 0)
+
+[node name="TallGrass4" parent="." unique_id=186612616 instance=ExtResource("3_712nc")]
+position = Vector2(64, -63)
+
+[node name="TallGrass5" parent="." unique_id=189308955 instance=ExtResource("3_712nc")]
+position = Vector2(0, -63)
+
+[node name="TallGrass2" parent="." unique_id=2033198808 instance=ExtResource("3_712nc")]
+position = Vector2(64, 0)

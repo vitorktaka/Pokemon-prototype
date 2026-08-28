@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://b1tbpno4o0skd"]
+
+[ext_resource type="Script" uid="uid://uhad44qcuxji" path="res://tall_grass.gd" id="1_eifqj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fq1bh"]
+size = Vector2(64, 64)
+
+[node name="TallGrass" type="Area2D" unique_id=2059192990]
+script = ExtResource("1_eifqj")
+metadata/_edit_group_ = true
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=899926268]
+offset_left = -32.0
+offset_top = -32.0
+offset_right = 32.0
+offset_bottom = 32.0
+color = Color(0.088218205, 0.74729145, 0, 1)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1479581150]
+shape = SubResource("RectangleShape2D_fq1bh")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
